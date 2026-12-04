@@ -1,8 +1,8 @@
 # EXPERIMENT NO. 5 – ZENER DIODE AS VOLTAGE REGULATOR
 
-| **Name:** | | **Reg. No.:** | |
+| **Name:** |srisakthipriya.s | **Reg. No.:** | 2601|
 |---|---|---|---|
-| **Date:** | | **Batch / Section:** | |
+| **Date:** |04/12/2026 | **Batch / Section:** |26ODJ166 |
 
 ---
 
@@ -44,30 +44,31 @@ In a Zener voltage regulator, the Zener diode is connected in reverse bias in pa
 
 ### A. Line regulation
 
-1. Connections are made as per the line regulation circuit diagram, with a fixed load resistance RL.
-2. Vary the regulated power supply (input) voltage Vin in steps.
-3. For each input voltage, note the output voltage Vo across the load and tabulate the readings.
-4. Plot a graph of input voltage Vin (x-axis) versus output voltage Vo (y-axis).
+1.Connection are made as per the line regulation circuit diagram, with a fixed load resistance RL.
+2.Vary the regulated power supply (input) voltage Vin in steps.
+3.For each input voltage, note the output voltage Vo across the load and tabulate the readings.
+4.Plot a graph of input voltage Vin (x-axis) versus output voltage Vo (y-axis).
 
 ### B. Load regulation
 
 1. Connections are made as per the load regulation circuit diagram.
 2. Set the input voltage Vin to a constant value above the Zener voltage.
 3. Note the no-load output voltage VNL with the load disconnected.
-4. Connect the load and vary the load resistance RL in steps; note the output voltage Vo for each value and tabulate the readings.
-5. Plot a graph of load resistance RL (x-axis) versus output voltage Vo (y-axis).
+4. Connect the load and vary the load resistance RL in steps; note the output voltage Vo for each 5 value and tabulate the readings.
+5.Plot a graph of load resistance RL (x-axis) versus output voltage Vo (y-axis).
 
 ## CIRCUIT DIAGRAM
 
 ### A. Line regulation
+<img width="772" height="485" alt="image" src="https://github.com/user-attachments/assets/f085efdb-25ce-4e31-9187-e085cbda4f38" />
 
-*[ Insert the line regulation circuit diagram here ]*
 
 **Figure 1:** Zener voltage regulator – line regulation
 
 ### B. Load regulation
 
-*[ Insert the load regulation circuit diagram here ]*
+<img width="635" height="363" alt="image" src="https://github.com/user-attachments/assets/a18eeca8-f4a1-48c0-9225-5dae78c3bda8" />
+
 
 **Figure 2:** Zener voltage regulator – load regulation
 
@@ -89,31 +90,31 @@ Build the Zener regulator circuit in Proteus using the 1N4735A, the series resis
 
 ## TABULATION
 
-### A. Line regulation (RL = ________ Ω, constant)
+### A. Line regulation (RL = 10k Ω, constant)
 
 | S. No. | Input voltage Vin (V) | Output voltage Vo (V) |
 |:---:|:---:|:---:|
-| 1 | | |
-| 2 | | |
-| 3 | | |
-| 4 | | |
-| 5 | | |
-| 6 | | |
-| 7 | | |
-| 8 | | |
+| 1 |10 |6.20 |
+| 2 |12 |6.21 |
+| 3 |14 |6.22 |
+| 4 |16 |6.23 |
+| 5 |18 |6.24 |
+| 6 |20 |6.24 |
+| 7 |22 |6.24 |
+| 8 |24 |6.25 |
 
-### B. Load regulation (Vin = ________ V, constant; VNL = ________ V)
+### B. Load regulation (Vin =12 V, constant; VNL = 6.21 V)
 
 | S. No. | Load resistance RL (Ω) | Output voltage Vo (V) |
 |:---:|:---:|:---:|
-| 1 | | |
-| 2 | | |
-| 3 | | |
-| 4 | | |
-| 5 | | |
-| 6 | | |
-| 7 | | |
-| 8 | | |
+| 1 |10,000 |6.21|
+| 2 |8000 |6.21|
+| 3 |6000 |6.21|
+| 4 |5000 |6.21|
+| 5 |4000 |6.21|
+| 6 |3000 |6.20|
+| 7 |2000 |6.20|
+| 8 |1000 |6.20|
 
 ## FORMULAE
 
@@ -127,13 +128,15 @@ Build the Zener regulator circuit in Proteus using the 1N4735A, the series resis
 
 ### A. Line regulation (Vin vs Vo)
 
-*[ Paste / draw the line regulation graph here ]*
+
+
 
 **Figure 5:** Line regulation characteristics
 
 ### B. Load regulation (RL vs Vo)
 
-*[ Paste / draw the load regulation graph here ]*
+
+
 
 **Figure 6:** Load regulation characteristics
 
